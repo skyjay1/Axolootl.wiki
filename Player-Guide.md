@@ -2,7 +2,7 @@ This page will help you set up an Axolootl Aquarium to care for Axolootls and ga
 
 Recommended steps:
 1. [Build an aquarium](#aquarium-basics)
-2. [Upgrade the aquarium](#aquarium_upgrades)
+2. [Upgrade the aquarium](#aquarium-upgrades)
 3. [Craft a Basic Axolootl](#axolootl-crafting)
 4. [Breed Axolootls](#axolootl-breeding)
 5. Profit!
