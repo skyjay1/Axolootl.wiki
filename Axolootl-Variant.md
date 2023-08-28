@@ -21,7 +21,7 @@ The Axolootl Variant contains information about a specific type of axolootl.
     * `"#minecraft:fishes": 0.02` 
 * `breed_food` ([Item Holder Set](https://forge.gemwire.uk/wiki/Holders#HolderSets))
   * A single item, list of items, or item tag for items that can be fed to the axolootl to cause it to breed. _Optional_. Defaults to no items.
-* `resource_generator` (https://github.com/skyjay1/Axolootl/wiki/Resource-Generator)
+* `resource_generator` ([Resource Generator](https://github.com/skyjay1/Axolootl/wiki/Resource-Generator))
   * A reference or direct definition for the resources that the axolootl can generate. _Optional_. Defaults to `axolootl:empty`.
 
 # JSON Format
