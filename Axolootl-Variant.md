@@ -2,27 +2,27 @@
 The Axolootl Variant contains information about a specific type of axolootl. 
 
 # Data
-* `translation_key` (string)
-  * The translation key for the display name of the variant. _Required_.
-* `tier` (number)
-  * The tier number to display, from `0` to `100`. The tier has no logical impact on gameplay; it is purely visual. It can be used to indicate to the player how many breeding iterations are required to obtain the variant. _Optional_. Defaults to `1`.
-* `rarity` ("common"|"uncommon"|"rare"|"epic")
-  * The [Rarity](https://minecraft.fandom.com/wiki/Rarity) of the variant. It is purely visual and has no impact on gameplay. Modded rarities are supported using the lowercase name of the rarity. _Optional_. Defaults to `"common"`.
-* `fire_immune` (true|false)
-  * Whether the axolootl is immune to fire damage. _Optional_. Defaults to `false`
-* `energy_cost` (number)
-  * The amount of Forge Energy to deplete every time the axolootl generates resources. _Optional_. Defaults to `0`
-* `model` ([Axolootl Model Settings](https://github.com/skyjay1/Axolootl/wiki/Axolootl-Model-Settings))
-  * The model settings for the variant. _Optional_. Defaults to no colors and lucy axolotl texture.
-* `food` ([Bonuses Provider](#bonuses-provider))
-  * The food bonuses provider for the axolootl. _Optional_. Defaults to the following bonuses:
+* `translation_key` (string) _Required_
+  * The translation key for the display name of the variant.
+* `tier` (number) _Optional_
+  * The tier number to display, from `0` to `100`. The tier has no logical impact on gameplay; it is purely visual. It can be used to indicate to the player how many breeding iterations are required to obtain the variant. Defaults to `1`.
+* `rarity` ("common"|"uncommon"|"rare"|"epic") _Optional_
+  * The [Rarity](https://minecraft.fandom.com/wiki/Rarity) of the variant. It is purely visual and has no impact on gameplay. Modded rarities are supported using the lowercase name of the rarity. Defaults to `"common"`.
+* `fire_immune` (true|false) _Optional_
+  * Whether the axolootl is immune to fire damage. Defaults to `false`
+* `energy_cost` (number) _Optional_
+  * The amount of Forge Energy to deplete every time the axolootl generates resources. Defaults to `0`
+* `model` ([Axolootl Model Settings](https://github.com/skyjay1/Axolootl/wiki/Axolootl-Model-Settings)) _Optional_
+  * The model settings for the variant. Defaults to no colors and lucy axolotl texture.
+* `food` ([Bonuses Provider](#bonuses-provider)) _Optional_
+  * The food bonuses provider for the axolootl. Defaults to the following bonuses:
     * `"minecraft:tropical_fish": 0.05` 
     * `"minecraft:pufferfish": -0.1` 
     * `"#minecraft:fishes": 0.02` 
-* `breed_food` ([Item Holder Set](https://forge.gemwire.uk/wiki/Holders#HolderSets))
-  * A single item, list of items, or item tag for items that can be fed to the axolootl to cause it to breed. _Optional_. Defaults to no items.
-* `resource_generator` ([Resource Generator](https://github.com/skyjay1/Axolootl/wiki/Resource-Generator))
-  * A reference or direct definition for the resources that the axolootl can generate. _Optional_. Defaults to `axolootl:empty`.
+* `breed_food` ([Item Holder Set](https://forge.gemwire.uk/wiki/Holders#HolderSets)) _Optional_
+  * A single item, list of items, or item tag for items that can be fed to the axolootl to cause it to breed. Defaults to no items.
+* `resource_generator` ([Resource Generator](https://github.com/skyjay1/Axolootl/wiki/Resource-Generator)) _Optional_
+  * A reference or direct definition for the resources that the axolootl can generate. Defaults to `axolootl:empty`.
 
 # JSON Format
 ```
