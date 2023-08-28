@@ -1,6 +1,9 @@
 # Overview
 The Axolootl Variant contains information about a specific type of axolootl. 
 
+# Usage
+Create a JSON file located at `data/[namespace]/axolootl/axolootl_variants/[path].json` where `[namespace]:[path]` is the ID of the Axolootl Variant. Names must be lowercase and contain no spaces.
+
 # Data
 * `translation_key` (string) _Required_
   * The translation key for the display name of the variant.
@@ -22,7 +25,7 @@ The Axolootl Variant contains information about a specific type of axolootl.
 * `breed_food` ([Item Holder Set](https://forge.gemwire.uk/wiki/Holders#HolderSets)) _Optional_
   * A single item, list of items, or item tag for items that can be fed to the axolootl to cause it to breed. Defaults to no items.
 * `resource_generator` ([Resource Generator](https://github.com/skyjay1/Axolootl/wiki/Resource-Generator)) _Optional_
-  * A reference or direct definition for the resources that the axolootl can generate. Defaults to `axolootl:empty`.
+  * A reference or direct definition for the resources that the axolootl can generate. Defaults to `axolootl:empty`. For compatibility purposes, it is recommended to make a separate file for the resource generator.
 
 # JSON Format
 ```
