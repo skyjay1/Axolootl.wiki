@@ -10,7 +10,7 @@ The Axolootl Variant contains information about a specific type of axolootl.
   * The [Rarity](https://minecraft.fandom.com/wiki/Rarity) of the variant. It is purely visual and has no impact on gameplay. Modded rarities are supported using the lowercase name of the rarity. _Optional_. Defaults to `"common"`.
 * `fire_immune` (true|false)
   * Whether the axolootl is immune to fire damage. _Optional_. Defaults to `false`
-* 'energy_cost` (number)
+* `energy_cost` (number)
   * The amount of Forge Energy to deplete every time the axolootl generates resources. _Optional_. Defaults to `0`
 * `model` ([Axolootl Model Settings](https://github.com/skyjay1/Axolootl/wiki/Axolootl-Model-Settings))
   * The model settings for the variant. _Optional_. Defaults to no colors and lucy axolotl texture.
