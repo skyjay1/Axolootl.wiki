@@ -44,9 +44,6 @@ The following Min Max Bounds accepts any number.
 # True Modifier Condition
 This condition always passes.
 
-## Data
-[none]
-
 ## JSON Format
 ```
 {
@@ -56,9 +53,6 @@ This condition always passes.
 
 # False Modifier Condition
 This condition never passes.
-
-## Data
-[none]
 
 ## JSON Format
 ```
