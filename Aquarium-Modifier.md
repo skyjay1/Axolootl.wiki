@@ -17,7 +17,7 @@ To indicate that certain aquarium modifiers must be present for the aquarium to 
 * `block` ([Block Predicate](https://minecraft.fandom.com/wiki/Custom_world_generation/block_predicate)) _Optional_
   * Any [Block State](https://minecraft.fandom.com/wiki/Block_states) inside the aquarium that matches the predicate will count as this aquarium modifier. Defaults to `false`.
 * `condition` ([Aquarium Modifier Condition](https://github.com/skyjay1/Axolootl/wiki/Aquarium-Modifier-Condition)) _Optional_
-  * The condition that determines if an aquarium modifier is actively providing bonuses. For example, the `count_capped` condition can be used to ensure that the bonuses provided by a modifier "max out" after placing too many of the same block. Defaults to `true`.
+  * The condition that determines if an aquarium modifier is active. Inactive Aquarium Modifiers do not provide any bonuses and do not count toward mandatory categories. For example, the `count_capped` condition can be used to ensure that the bonuses provided by a modifier "max out" after placing too many of the same block. Defaults to `true`.
 
 # JSON Format
 The following Aquarium Modifier uses the same translation key as Bubble Coral and applies to bubble coral and bubble coral fans. It actively provides a `+6%` resource generation speed bonus for the first 2 `axolootl:bubble_coral` aquarium modifiers and the first 10 aquarium modifiers in the `axolootl:coral_cluster` aquarium modifier tag.
