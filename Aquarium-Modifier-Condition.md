@@ -83,7 +83,7 @@ The following modifier condition passes when there are between 1 and 5 (inclusiv
 ```
 
 # Count Capped Modifier Condition
-This condition passes when for the first few aquarium modifier(s) (excluding this one) in the tank. When there are too many matching modifiers, the specified number of modifiers remain active while all others become inactive.
+This condition passes for the first few aquarium modifier(s) (excluding this one) in the tank. When there are too many matching modifiers, the specified number of modifiers remain active while all others become inactive.
 
 ## Data
 * `modifier` (Aquarium Modifier [Holder Set](https://forge.gemwire.uk/wiki/Holders#HolderSets)) _Required_
@@ -197,3 +197,191 @@ The following modifier condition passes when there are between 3 and 5 (inclusiv
 }
 ```
 
+# Distance Modifier Condition
+This condition passes when a specified aquarium modifier is within a specified number of blocks from the modifier. The distance is measured according to [Taxicab distance](https://minecraft.fandom.com/wiki/Taxicab_distance) AKA [Manhattan distance](https://simple.wikipedia.org/wiki/Manhattan_distance). This means, for example, a diagonally adjacent block would have a distance of 2.
+
+## Data
+* `modifier` (Aquarium Modifier [Holder Set](https://forge.gemwire.uk/wiki/Holders#HolderSets)) _Required_
+  * One or more [Aquarium Modifiers](https://github.com/skyjay1/Axolootl/wiki/Aquarium-Modifier) to test.
+* `distance` (number|[Int Provider](https://minecraft.fandom.com/wiki/Configured_feature/int_provider)) _Required_
+  * The distance or range to test for the specified aquarium modifier(s)
+* `offset` (XYZ) _Optional_
+  * An amount to offset from the modifier position, useful for multiblocks. Defaults to `[0, 0, 0]`.
+
+## JSON Format
+The following modifier condition passes when there is an `axolootl:nursery` modifier between 1 and 5 blocks from the modifier.
+```
+{
+  "type": "axolootl:distance",
+  "modifier": "axolootl:nursery",
+  "distance": {
+    "type": "minecraft:uniform",
+    "min_inclusive": 1,
+    "max_inclusive": 5
+  }
+}
+```
+
+# Time Modifier Condition
+This condition passes when the game time (calculated by `24000 * day count + day time`) is within some range and period, similar to the [Time Check Predicate](https://minecraft.fandom.com/wiki/Predicate#Predicate_JSON_format) used in loot tables.
+
+## Data
+* `period` (number) _Optional_
+  * The amount to modulo reduce the game time before comparing it to the `range`.
+* `range` (number|[Int Provider](https://minecraft.fandom.com/wiki/Configured_feature/int_provider))
+  * A number or range of time values to allow.
+
+## JSON Format
+The following modifier condition passes when the game time is between `0` and `6000` every `24000` ticks (in other words, it passes during the first half of the day and fails at other times)
+```
+{
+  "type": "axolootl:time",
+  "period": 24000,
+  "range": {
+    "type": "minecraft:uniform",
+    "min_inclusive": 0,
+    "max_inclusive": 6000
+  }
+}
+```
+
+# Weather Modifier Condition
+This condition passes when the weather at the block position matches some value, similar to the [Weather Check Predicate](https://minecraft.fandom.com/wiki/Predicate#Predicate_JSON_format) used in loot tables. When neither `raining` nor `thundering` are defined, the condition never passes.
+
+## Data
+* `raining` (true|false) _Optional_
+  * When `true`, the condition passes if it is raining or thundering. When `false`, the condition passes only if it is not raining. When omitted, raining is ignored.
+* `thundering` (true|false) _Optional_
+  * When `true`, the condition passes if it is thundering. When `false`, the condition passes only if it is not thundering. When omitted, thundering is ignored. 
+
+## JSON Format
+The following modifier condition passes when it is raining and not thundering.
+```
+{
+  "type": "axolootl:weather",
+  "raining": true,
+  "thundering": false
+}
+```
+
+# Chance Modifier Condition
+This condition passes when a random number is generated that is below a specified number.
+
+## Data
+* `chance` (number) _Required_
+
+## JSON Format
+The following modifier condition passes `42%` of the time.
+```
+{
+  "type": "axolootl:chance",
+  "chance": 0.42
+}
+```
+
+# Block Modifier Condition
+This condition passes when the block state at the modifier position matches some predicate.
+
+## Data
+* `predicate` ([Block Predicate](https://minecraft.fandom.com/wiki/Custom_world_generation/block_predicate)) _Required_
+  * The Block Predicate to test at the modifier position.
+
+## JSON Format
+The following modifier condition passes when the block at the modifier position is a lit smoker.
+```
+{
+  "type": "axolootl:block",
+  "predicate": {
+    "type": "axolootl:matching_state",
+    "blocks": "minecraft:smoker",
+    "state": {
+      "lit": true
+    }
+  }
+}
+```
+
+# Energy Modifier Condition
+This condition passes when the block at the modifier position contains at least the specified amount of Forge Energy.
+
+## Data
+* `energy` (number) _Required_
+  * The minimum amount of energy (inclusive) to require.
+
+## JSON Format
+The following modifier condition passes when the block at the modifier position has at least `10` Forge Energy units stored.
+```
+{
+  "type": "axolootl:energy",
+  "energy": 10
+}
+```
+
+# Location Modifier Condition
+This condition passes when the block at the modifier position matches certain conditions, similar to the [Location Check Predicate](https://minecraft.fandom.com/wiki/Predicate#Predicate_JSON_format) used in loot tables.
+
+## Min Max Bounds
+A single number or a range of numbers. When not defined as a single number and neither `min` nor `max` are specified, all numbers are allowed.
+* `min` (number) _Optional_ 
+  * The minimum number, inclusive. When not specified, allows all numbers less than `max`.
+* `max` (number) _Optional_
+  * The maximum number, inclusive. When not specified, allows all numbers greater than `min`.
+
+## Position
+Contains X, Y, and Z bounds to test.
+* `x` (number|[Min Max Bounds](#min-max-bounds)) _Optional_
+  * The x position to allow. When not specified, x position is ignored.
+* `y` (number|[Min Max Bounds](#min-max-bounds)) _Optional_
+  * The y position to allow. When not specified, y position is ignored.
+* `z` (number|[Min Max Bounds](#min-max-bounds)) _Optional_
+  * The z position to allow. When not specified, z position is ignored.
+
+## Fluid Predicate
+Contains a fluid and fluid properties to test.
+* `fluid` (namespaced ID) _Optional_
+  * The [fluid ID](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Fluids).
+* `tag` (namespaced ID) _Optional_
+  * The fluid [tag](https://minecraft.fandom.com/wiki/Tag).
+* `state` (map of [Block State Property](https://minecraft.fandom.com/wiki/Block_states) to value) _Optional_
+  * The block state properties to test. Only exact values are supported (`min` and `max` are not currently supported)
+
+## Data
+* `position` ([Position](#position)) _Optional_
+  * The world-space coordinates to allow the modifier to be active. When not specified, the position is ignored.
+* `offset` (XYZ) _Optional_
+  * The offset to apply before testing the modifier position. Defaults to `[0, 0, 0]`.
+* `biome` (Biome [Holder Set](https://forge.gemwire.uk/wiki/Holders#HolderSets)) _Optional_
+  * One or more [Biomes](https://minecraft.fandom.com/wiki/Biome) to allow the modifier to be active. When not specified, the biome is ignored.
+* `structure` (Structure [Holder Set](https://forge.gemwire.uk/wiki/Holders#HolderSets)) _Optional_
+  * One or more [Structures](https://minecraft.fandom.com/wiki/Structure) to allow the modifier to be active. When not specified, structures are ignored.
+* `dimension` (Dimension [Holder Set](https://forge.gemwire.uk/wiki/Holders#HolderSets)) _Optional_
+  * One or more [Dimensions](https://minecraft.fandom.com/wiki/Dimension) to allow the modifier to be active. When not specified, the dimension is ignored.
+* `smokey` (true|false) _Optional_
+  * When `true`, passes if the block has smoke. When `false`, passes if the block does not have smoke. When omitted, smoke is ignored.
+* `light` (number|[Min Max Bounds](#min-max-bounds)) _Optional_
+  * The light level to test at the modifier position. When omitted, light levels are ignored.
+* `fluid` ([Fluid Predicate](#fluid-predicate)) _Optional_
+  * The fluid at the modifier position. When omitted, fluids are ignored.
+* `block` ([Block Predicate](https://minecraft.fandom.com/wiki/Custom_world_generation/block_predicate)) _Optional_
+  * The block predicate to test at the modifier position. Defaults to `true`.
+
+## JSON Format
+The following modifier condition passes when the modifier is between `y=0` and `y=256` (inclusive) in an ocean or deep ocean biome. The modifier position must have a light level of `4` or higher.
+```
+{
+  "type": "axolootl:location",
+  "position": {
+    "y": {
+      "min": 0.0,
+      "max": 256.0
+    }
+  },
+  "biome": [
+    "minecraft:ocean",
+    "minecraft:deep_ocean"
+  ],
+  "light": {
+    "min": 4
+  }
+}
+```
