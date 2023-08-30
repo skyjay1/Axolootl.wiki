@@ -7,6 +7,39 @@ The following data is required for all modifier conditions.
   * The registry ID of the Modifier Condition
 
 ***
+# Min Max Bounds
+Many modifier conditions require a number or a range of numbers. This is referred to as Min Max Bounds. They can be defined using a single number or using a minimum and/or maximum.
+
+## Data
+* `min` (number) _Optional_ 
+  * The minimum number, inclusive. When not specified, allows all numbers less than `max`.
+* `max` (number) _Optional_
+  * The maximum number, inclusive. When not specified, allows all numbers greater than `min`.
+
+## JSON Format
+The following Min Max Bounds accepts exactly `24`.
+```
+"value": 24
+```
+The following Min Max Bounds accepts any number from `1` to `10` (inclusive).
+```
+"value": {
+  "min": 1,
+  "max": 10
+}
+```
+The following Min Max Bounds accepts `5` or greater.
+```
+"value": {
+  "min": 5
+}
+```
+The following Min Max Bounds accepts any number.
+```
+"value": {}
+```
+
+***
 
 # True Modifier Condition
 This condition always passes.
@@ -59,7 +92,7 @@ This condition passes when there is a specific number of the specified aquarium 
 ## Data
 * `modifier` (Aquarium Modifier [Holder Set](https://forge.gemwire.uk/wiki/Holders#HolderSets)) _Required_
   * One or more [Aquarium Modifiers](https://github.com/skyjay1/Axolootl/wiki/Aquarium-Modifier) to check if they exist in the tank.
-* `count` (number|[Int Provider](https://minecraft.fandom.com/wiki/Configured_feature/int_provider)) _Required_
+* `count` (number|[Min Max Bounds](#min-max-bounds)) _Required_
   * The number or range of [Aquarium Modifiers](https://github.com/skyjay1/Axolootl/wiki/Aquarium-Modifier) to allow. 
 * `active` (true|false) _Optional_
   * Whether to only count modifiers that are currently active. Defaults to _false_.
@@ -74,9 +107,8 @@ The following modifier condition passes when there are between 1 and 5 (inclusiv
     "axolootl:powered_pump"
   ],
   "count": {
-    "type": "minecraft:uniform_int",
-    "min_inclusive": 1,
-    "max_inclusive": 5
+    "min": 1,
+    "max": 5
   },
   "active": true
 }
@@ -180,19 +212,17 @@ This condition passes when there are a specified number of a specified axolootl 
 ## Data
 * `variant` (Axolootl Variant [Holder Set](https://forge.gemwire.uk/wiki/Holders#HolderSets)) _Optional_
   * The [Axolootl Variant(s)](https://github.com/skyjay1/Axolootl/wiki/Axolootl-Variant) to count. If not specified, all axolootl variants are counted.
-* `count` (number|[Int Provider](https://minecraft.fandom.com/wiki/Configured_feature/int_provider)) _Required_
+* `count` (number|[Min Max Bounds](#min-max-bounds)) _Required_
   * The number or range of the specified axolootl variant to allow.
 
 ## JSON Format
-The following modifier condition passes when there are between 3 and 5 (inclusive) `axolootl:stone` axolootls in the aquarium.
+The following modifier condition passes when there are at least 3 `axolootl:stone` axolootls in the aquarium.
 ```
 {
   "type": "axolootl:axolootl_count",
   "variant": "axolootl:stone",
   "count": {
-    "type": "minecraft:uniform",
-    "min_inclusive": 3,
-    "max_inclusive": 5
+    "min": 3
   }
 }
 ```
@@ -203,21 +233,19 @@ This condition passes when a specified aquarium modifier is within a specified n
 ## Data
 * `modifier` (Aquarium Modifier [Holder Set](https://forge.gemwire.uk/wiki/Holders#HolderSets)) _Required_
   * One or more [Aquarium Modifiers](https://github.com/skyjay1/Axolootl/wiki/Aquarium-Modifier) to test.
-* `distance` (number|[Int Provider](https://minecraft.fandom.com/wiki/Configured_feature/int_provider)) _Required_
+* `distance` (number|[Min Max Bounds](#min-max-bounds)) _Required_
   * The distance or range to test for the specified aquarium modifier(s)
 * `offset` (XYZ) _Optional_
   * An amount to offset from the modifier position, useful for multiblocks. Defaults to `[0, 0, 0]`.
 
 ## JSON Format
-The following modifier condition passes when there is an `axolootl:nursery` modifier between 1 and 5 blocks from the modifier.
+The following modifier condition passes when there is an `axolootl:nursery` modifier no more than 5 blocks from the modifier.
 ```
 {
   "type": "axolootl:distance",
   "modifier": "axolootl:nursery",
   "distance": {
-    "type": "minecraft:uniform",
-    "min_inclusive": 1,
-    "max_inclusive": 5
+    "max": 5
   }
 }
 ```
@@ -228,7 +256,7 @@ This condition passes when the game time (calculated by `24000 * day count + day
 ## Data
 * `period` (number) _Optional_
   * The amount to modulo reduce the game time before comparing it to the `range`.
-* `range` (number|[Int Provider](https://minecraft.fandom.com/wiki/Configured_feature/int_provider))
+* `range` (number|[Min Max Bounds](#min-max-bounds))
   * A number or range of time values to allow.
 
 ## JSON Format
@@ -238,9 +266,8 @@ The following modifier condition passes when the game time is between `0` and `6
   "type": "axolootl:time",
   "period": 24000,
   "range": {
-    "type": "minecraft:uniform",
-    "min_inclusive": 0,
-    "max_inclusive": 6000
+    "min": 0,
+    "max": 6000
   }
 }
 ```
