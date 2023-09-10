@@ -20,6 +20,9 @@ Next, collect all the blocks you want to build with. The outer walls must be any
 * Aquarium Glass
 * [Upgrades](#aquarium-upgrades) (more on that later)
 
+![Aquarium Glass recipe image](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/recipes/crafting/aquarium_glass.png)
+![Aquarium Roof recipe image](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/recipes/crafting/aquarium_roof.png)
+
 > Make sure to fully enclose a rectangular/cuboid area! The inside can be hollow but the outside cannot have any gaps.
 
 // TO DO image of fully built aquarium
@@ -29,59 +32,75 @@ Once you finish building your aquarium, replace one of the blocks in the wall wi
 
 ## Controller
 The Aquarium Controller is the "brains" of the aquarium. It tracks axolootls and tank upgrades in one handy UI. Click on the Controller to see what it can do!
-// TO DO crafting recipe image
-// TO DO UI image
+
+![Controller recipe image](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/recipes/crafting/aquarium_controller.png)
+
+// TO DO UI image of activated controller
 
 ## Aquarium Floor
-Hold a sand or gravel block and click on the aquarium floor to customize it. If you don't like how it looks, use a shovel on the aquarium floor to quickly take the block out.
+Hold a sand or gravel block and click on the aquarium floor to customize it. If you don't like how it looks, use a shovel on the aquarium floor to quickly take the block out. Crafting recipes are also available for sand and gravel variants.
+
+![Aquarium floor recipe image](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/recipes/crafting/aquarium_floor.png)
 
 # Aquarium Upgrades
 A basic aquarium can do some things, but additional blocks are necessary to unlock its full potential.
 
 ## Bubbler
 The Bubbler is the first and most important mandatory upgrade. It can be placed _inside_ the aquarium to provide a comfortable and healthy environment. It can be upgraded to the Powered Bubbler if you have a mod that provides Forge Energy.
-// TO DO crafting recipe image
+
+![Bubbler recipe image](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/recipes/crafting/bubbler.png)
+![Powered bubbler recipe image](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/recipes/crafting/powered_bubbler.png)
 
 ## Output
 The Aquarium Output is the second mandatory upgrade. It can be placed as part of the outer wall. You can upgrade it to the Large Aquarium Output for more storage space.
-// TO DO crafting recipe image for regular output
-// TO DO crafting recipe image for large output
+
+![Aquarium Output recipe image](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/recipes/crafting/aquarium_output.png)
+![Large Aquarium Output recipe image](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/recipes/crafting/large_aquarium_output.png)
 
 ## Axolootl Interface
 This block can be placed as part of the outer wall. It allows you to quickly insert and remove axolootls from your aquarium without getting your feet wet. A must have for the serious axolootl caretaker!
-// TO DO crafting recipe image
+
+![Axolootl Interface recipe image](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/recipes/crafting/aquarium_axolootl_interface.png)
 
 ## Axolootl Inspector
 This block can be placed as part of the outer wall. It allows you to inspect axolootl variants and learn more about each one.
-// TO DO crafting recipe image
+
+![Axolootl Inspector recipe image](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/recipes/crafting/aquarium_axolootl_inspector.png)
 
 ## Water Interface
-This handy block allows you fill up a large tank without having to place every single bucket of water yourself. It can be placed as part of the outer wall and must have unobstructed access to the inside of the tank. Insert water buckets or pump in water using a pipe mod. Power the block with redstone to pause its operation.
-// TO DO crafting recipe image
+This handy block allows you fill up a large tank without having to place every single bucket of water yourself. It can be placed as part of the outer wall and must have unobstructed access to the inside of the tank. Insert water buckets or pump in water using a pipe mod. Power the block with redstone to pause it.
+
+![Water Interface recipe image](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/recipes/crafting/aquarium_water_interface.png)
 
 ## Autofeeder
 This block can be placed _inside_ the aquarium to automatically feed axolootls. Well-fed axolootls give speed bonuses to your aquarium.
-// TO DO crafting recipe image
+
+![Autofeeder recipe image](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/recipes/crafting/autofeeder.png)
 
 ## Breeder
 This block can be placed _inside_ the aquarium to automatically breed axolootls. **There is no way to breed axolootls by hand**, so this upgrade is extremely important!
-// TO DO crafting recipe image
+
+![Breeder recipe image](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/recipes/crafting/breeder.png)
 
 ## Monsterium
-This block can be placed _inside_ the aquarium to allow offspring that produce mob resources. It does not replace the [Breeder](#breeder).
-// TO DO crafting recipe image
+This block can be placed _inside_ the aquarium to allow offspring that produce mob resources. It is an addition to the [Breeder](#breeder), not a replacement.
+
+![Monsterium recipe image](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/recipes/crafting/monsterium.png)
 
 ## Nursery
 This block can be placed _inside_ the aquarium provide a small speed boost to the [Breeder](#breeder) and [Monsterium](#monsterium).
-// TO DO crafting recipe image
+
+![Nursery recipe image](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/recipes/crafting/nursery.png)
 
 ## Energy Interface
 Some upgrades require Forge Energy. These upgrades are optional and require you to install a mod that can produce Forge Energy. Connect the Energy Interface to a Forge Energy producer in order to disperse energy to the rest of the aquarium.
-// TO DO crafting recipe image
+
+![Energy Interface recipe image](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/recipes/crafting/aquarium_energy_interface.png)
 
 ## Aquarium Airlock
-This block can be placed as part of the outer wall. It allows you to enter and exit the tank without breaking holes in the glass. Not required, but highly recommended to have.
-// TO DO crafting recipe image
+This block can be placed as part of the outer wall. It allows you to enter and exit the tank without breaking holes in the glass or letting your axolootls escape. Not required, but highly recommended to have.
+
+![Airlock recipe image](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/recipes/crafting/aquarium_airlock.png)
 
 ## Decoration
 Some decoration blocks provide your aquarium with speed bonuses! Check the list inside the [Controller](#controller) to find out more. It pays to take good care of your axolootls :)
@@ -89,7 +108,8 @@ Some decoration blocks provide your aquarium with speed bonuses! Check the list 
 
 # Axolootl Crafting
 Only one Axolootl can be crafted: the Basic Axolootl.
-// TO DO crafting recipe image
+
+![Bubbler recipe image](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/recipes/crafting/basic_axolootl.png)
 
 # Axolootl Breeding
 Once you have two or more Basic Axolootls, you can begin breeding them. Open the [Breeder](#breeder) or [Monsterium](#monsterium) and place the appropriate breeding food inside. For Basic Axolootls, this includes most fish.
