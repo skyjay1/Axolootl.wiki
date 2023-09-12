@@ -23,19 +23,22 @@ Next, collect all the blocks you want to build with. The outer walls must be any
 ![Aquarium Glass recipe image](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/recipes/crafting/aquarium_glass.png)
 ![Aquarium Roof recipe image](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/recipes/crafting/aquarium_roof.png)
 
-> Make sure to fully enclose a rectangular/cuboid area! The inside can be hollow but the outside cannot have any gaps.
+> Make sure to fully enclose a rectangular/cuboid area! The inside is hollow but the outside cannot have any gaps.
 
-// TO DO image of fully built aquarium
+![Empty Aquarium](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/aquarium/empty_aquarium.png)
 
 Once you finish building your aquarium, replace one of the blocks in the wall with a [Controller](#controller). Open the Controller and press "Activate." If the tank is built correctly, the Controller will detect the tank and start running.
-// TO DO UI image of Activate button
+
+![Aquarium Controller](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/aquarium/aquarium_controller.png)
+
+![Aquarium Controller Activate button](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/aquarium/aquarium_controller_ui_activate.png)
 
 ## Controller
 The Aquarium Controller is the "brains" of the aquarium. It tracks axolootls and tank upgrades in one handy UI. Click on the Controller to see what it can do!
 
 ![Controller recipe image](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/recipes/crafting/aquarium_controller.png)
 
-// TO DO UI image of activated controller
+![Aquarium Controller Activate button](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/aquarium/aquarium_controller_ui.png)
 
 ## Aquarium Floor
 Hold a sand or gravel block and click on the aquarium floor to customize it. If you don't like how it looks, use a shovel on the aquarium floor to quickly take the block out. Crafting recipes are also available for sand and gravel variants.
@@ -63,7 +66,7 @@ This block can be placed as part of the outer wall. It allows you to quickly ins
 ![Axolootl Interface recipe image](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/recipes/crafting/aquarium_axolootl_interface.png)
 
 ## Axolootl Inspector
-This block can be placed as part of the outer wall. It allows you to inspect axolootl variants and learn more about each one.
+This block can be placed as part of the outer wall. It allows you to inspect axolootl variants and learn more about the resources they generate, their lineage, foods, and more.
 
 ![Axolootl Inspector recipe image](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/recipes/crafting/aquarium_axolootl_inspector.png)
 
@@ -114,12 +117,10 @@ Only one Axolootl can be crafted: the Basic Axolootl.
 # Axolootl Breeding
 Once you have two or more Basic Axolootls, you can begin breeding them. Open the [Breeder](#breeder) or [Monsterium](#monsterium) and place the appropriate breeding food inside. For Basic Axolootls, this includes most fish.
 
-// TO DO JEI breeding image for Basic and Basic axolootls
+![JEI Recipe for Basic and Basic Axolootl breeding](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/recipes/breeding/basic_and_basic.png)
 
 The [Monsterium](#monsterium) is required to breed axolootls that produce mob drops, such as Creeper, Spider, or Zombie Axolootls.
 
 Eventually your axolootls will consume the food and breed to create a brand-new axolootl! Different combinations of axolootls will produce different offspring, which in turn produce different resources.
 
 **Spoiler Alert**: A rough guide to axolootl breeding lineages can be found [here](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/Axolootl.pdf).
-
-TO DO
