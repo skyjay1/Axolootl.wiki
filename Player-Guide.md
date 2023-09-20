@@ -66,7 +66,7 @@ This block can be placed as part of the outer wall. It allows you to quickly ins
 ![Axolootl Interface recipe image](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/recipes/crafting/aquarium_axolootl_interface.png)
 
 ## Axolootl Inspector
-This block can be placed as part of the outer wall. It allows you to inspect axolootl variants and learn more about the resources they generate, their lineage, foods, and more.
+This block can be placed as part of the outer wall. It allows you to inspect axolootl variants and learn more about the resources they generate, their lineage, foods, and more. See [Axolootl Research](#axolootl-research) for instructions.
 
 ![Axolootl Inspector recipe image](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/recipes/crafting/aquarium_axolootl_inspector.png)
 
@@ -107,7 +107,8 @@ This block can be placed as part of the outer wall. It allows you to enter and e
 
 ## Decoration
 Some decoration blocks provide your aquarium with speed bonuses! Check the list inside the [Controller](#controller) to find out more. It pays to take good care of your axolootls :)
-// TO DO example image of decorated tank
+
+![Decorated aquarium](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/aquarium/aquarium_interior_example.png)
 
 # Axolootl Crafting
 Only one Axolootl can be crafted: the Basic Axolootl.
@@ -124,3 +125,20 @@ The [Monsterium](#monsterium) is required to breed axolootls that produce mob dr
 Eventually your axolootls will consume the food and breed to create a brand-new axolootl! Different combinations of axolootls will produce different offspring, which in turn produce different resources.
 
 **Spoiler Alert**: A rough guide to axolootl breeding lineages can be found [here](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/Axolootl.pdf).
+
+# Axolootl Research
+The [Axolootl Inspector](#axolootl-inspector) can be used to research axolootl resources, foods, lineage, and more.
+
+![Axolootl Research Details](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/aquarium/axolootl_research_details.png)
+
+## Commands
+The `axresearch` command can be used to add or remove axolootl research from one or more players.
+* `/axresearch grant <target> all`
+  * Adds all axolootl research to the given player(s)
+* `/axresearch grant <target> <namespace:axolootl_variant>`
+  * Adds axolootl research for a single variant to the given player(s)
+* `/axresearch revoke <target> all`
+  * Removes all axolootl research from the given player(s)
+* `/axresearch revoke <target> <namespace:axolootl_variant>`
+  * Removes axolootl research for a single variant from the given player(s)
+
