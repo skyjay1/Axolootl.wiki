@@ -127,7 +127,7 @@ Eventually your axolootls will consume the food and breed to create a brand-new 
 **Spoiler Alert**: A rough guide to axolootl breeding lineages can be found [here](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/Axolootl.pdf).
 
 # Axolootl Research
-The [Axolootl Inspector](#axolootl-inspector) can be used to research axolootl resources, foods, lineage, and more.
+The [Axolootl Inspector](#axolootl-inspector) can be used to research axolootl resources, foods, lineage, and more. Research progress is tracked per player; the player who removes the axolootl bucket from the inspector upon completion is granted the research.
 
 ![Axolootl Research Details](https://github.com/skyjay1/Axolootl/blob/main-1.19.2/files/img/aquarium/axolootl_research_details.png)
 
