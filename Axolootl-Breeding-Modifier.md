@@ -71,11 +71,11 @@ There are two ways to define a Weighted Entry Predicate
   * The variant wildcard `"[namespace]:*"` matches any variants with the namespace `[namespace]`
   * The namespace wildcard `"*:[variant]"` matches variants with the path `[variant]` in any namespace
   * The wildcard `"*"` or `"*:*"` matches everything
-2. A string that follows the rules above and/or an [Int Provider](https://minecraft.fandom.com/wiki/Configured_feature/int_provider) to match the weight
+2. A string that follows the rules above and/or a [Min Max Bounds](https://github.com/skyjay1/Axolootl/wiki/Aquarium-Modifier-Condition#min-max-bounds) to match the weight
 * `variant` (string) _Optional_
   * The variant(s) to match. Defaults to the wildcard `"*"`
-* `weight` (number|[Int Provider](https://minecraft.fandom.com/wiki/Configured_feature/int_provider)) _Optional_
-  * A `constant`, `uniform`, or other int provider to match the weight of a weighted entry. Only the minimum and maximum values are considered.
+* `weight` (number|[Min Max Bounds](https://github.com/skyjay1/Axolootl/wiki/Aquarium-Modifier-Condition#min-max-bounds)) _Optional_
+  * The weight of a weighted entry to match.
 
 ## JSON Format
 The following Axolootl Breeding Modifier removes the Oak axolootl from the breeding recipe at `data/axolootl/axolootl/breeding/basic_and_basic.json`
@@ -94,9 +94,8 @@ The following Axolootl Breeding Modifier removes all axolootls in the `axolootl`
   "predicate": {
     "variant": "axolootl:*",
     "weight": {
-      "type": "minecraft:uniform",
-      "min_inclusive": 1,
-      "max_inclusive": 20
+      "min": 1,
+      "max": 20
     }
   }
 }
@@ -112,15 +111,17 @@ Combines the [Add](#add-axolootl-breeding-modifier) and [Remove](#remove-axoloot
   * A single predicate or list of predicates to remove entries from the target breeding recipe
 
 ## JSON Format
-The following Axolootl Breeding Modifier adds Slime axolootl, then removes Zombie axolootl and Creeper axolootl from the breeding recipe at `data/axolootl/axolootl/breeding/bone_and_bone.json`
+The following Axolootl Breeding Modifier adds Slime axolootl, then removes Zombie axolootl and Creeper axolootl from the breeding recipe at `data/[namespace]/axolootl/breeding/bone_and_bone.json` for any namespace
 ```
 {
   "type": "axolootl:sequence",
-  "target": "axolootl:bone_and_bone",
-  "add": {
-    "weight": 2,
-    "data": "axolootl:slime"
-  },
+  "target": "*:bone_and_bone",
+  "add": [
+    {
+      "weight": 2,
+      "data": "axolootl:slime"
+    }
+  ],
   "remove": [
     "axolootl:zombie",
     "axolootl:creeper"
