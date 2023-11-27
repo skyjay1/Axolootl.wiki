@@ -10,7 +10,7 @@ Create a JSON file located at `data/[namespace]/axolootl/axolootl_variants/[path
 * `tier` (number) _Optional_
   * The tier number to display, from `0` to `100`. The tier has no logical impact on gameplay; it is purely visual. It can be used to indicate to the player how many breeding iterations are required to obtain the variant. Defaults to `1`.
 * `rarity` ("common"|"uncommon"|"rare"|"epic") _Optional_
-  * The [Rarity](https://minecraft.fandom.com/wiki/Rarity) of the variant. It is purely visual and has no impact on gameplay. Modded rarities are supported using the lowercase name of the rarity. Defaults to `"common"`.
+  * The [Rarity](https://minecraft.wiki/w/Rarity) of the variant. It is purely visual and has no impact on gameplay. Modded rarities are supported using the lowercase name of the rarity. Defaults to `"common"`.
 * `fire_immune` (true|false) _Optional_
   * Whether the axolootl is immune to fire damage. Defaults to `false`
 * `energy_cost` (number) _Optional_
