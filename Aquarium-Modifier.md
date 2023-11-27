@@ -14,7 +14,7 @@ To indicate that certain aquarium modifiers must be present for the aquarium to 
   * The bonuses provided by the aquarium modifier.
 * `dimensions` (XYZ) _Optional_
   * The X, Y, and Z size of the aquarium modifier, for use by multiblock modifiers. Defaults to `[1, 1, 1]`.
-* `block` ([Block Predicate](https://minecraft.fandom.com/wiki/Custom_world_generation/block_predicate)) _Optional_
+* `block` (Block Predicate) _Optional_
   * Any [Block State](https://minecraft.fandom.com/wiki/Block_states) inside the aquarium that matches the predicate will count as this aquarium modifier. Defaults to `false`.
 * `condition` ([Aquarium Modifier Condition](https://github.com/skyjay1/Axolootl/wiki/Aquarium-Modifier-Condition)) _Optional_
   * The condition that determines if an aquarium modifier is active. Inactive Aquarium Modifiers do not provide any bonuses and do not count toward mandatory categories. For example, the `count_capped` condition can be used to ensure that the bonuses provided by a modifier "max out" after placing too many of the same block. Defaults to `true`.
@@ -28,7 +28,7 @@ The following Aquarium Modifier uses the same translation key as Bubble Coral an
     "generation": 0.06
   },
   "block": {
-    "type": "minecraft:matching_blocks",
+    "type": "minecraft:matching_blocks", // note: in 1.19.3, use "axolootl:matching_blocks"
     "blocks": [
       "minecraft:bubble_coral",
       "minecraft:bubble_coral_fan"
