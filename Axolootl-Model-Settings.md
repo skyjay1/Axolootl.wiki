@@ -11,7 +11,7 @@ The Axolootl Model Settings are a part of the [Axolootl Variant](https://github.
 * `primary_texture` (namespaced ID) _Optional_
   * The entity texture location to be recolored using the primary color. The file must be located at `assets/[namespace]/textures/entity/axolootl/[path].png`.
 * `secondary_texture` (namespaced ID) _Optional_
-  * The entity texture location to be recolored using the primary color. The file must be located at `assets/[namespace]/textures/entity/axolootl/[path].png`.
+  * The entity texture location to be recolored using the secondary color. The file must be located at `assets/[namespace]/textures/entity/axolootl/[path].png`.
 * `entity` (namespaced ID) _Optional_
   * The ID of the [GeckoLib](https://github.com/bernie-g/geckolib) model file. The file must be located at `assets/[namespace]/geo/entity/axolootl/[path].geo.json`. Defaults to `axolootl:axolootl`
 * `animations` (namespaced ID) _Optional_
