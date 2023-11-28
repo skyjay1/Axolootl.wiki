@@ -4,9 +4,6 @@ The Axolootl Variant contains information about a specific type of axolootl.
 # Usage
 Create a JSON file located at `data/[namespace]/axolootl/axolootl_variants/[path].json` where `[namespace]:[path]` is the ID of the Axolootl Variant. Names must be lowercase and contain no spaces.
 
-# Item Model
-By default, the "Axolootl in a Bucket" item uses a layered and tinted model file for each Axolootl Variant. To specify a custom model for any variant, place a model JSON file at `assets/[namespace]/models/item/axolootl_bucket/[variant].json`. The `"axolootl:baby"` [Item Property Override](https://forge.gemwire.uk/wiki/Item_Properties#Using_Overrides) is available to differentiate between buckets with baby axolootls (`1.0`) and adult axolootls (`0.0`).
-
 # Data
 * `translation_key` (string) _Required_
   * The translation key for the display name of the variant.
@@ -101,3 +98,6 @@ The second option is to separately define resource generation, autofeeding, and 
   "duration": 4000 # bonus will last for 4000 ticks
 }
 ```
+
+# Item Model
+By default, the "Axolootl in a Bucket" item uses a layered and tinted model file for each Axolootl Variant. To specify a custom model for any variant, place a model JSON file at `assets/[namespace]/models/item/axolootl_bucket/[variant].json`. The `"axolootl:baby"` [Item Property Override](https://forge.gemwire.uk/wiki/Item_Properties#Using_Overrides) is available to differentiate between buckets with baby axolootls (`1.0`) and adult axolootls (`0.0`).
